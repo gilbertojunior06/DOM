@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>30 Exercícios DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 id="titulo">Texto original</h1>
+  <p>Playground com 30 exercícios de manipulação do DOM em JavaScript.</p>
+</header>
+
+<main>
+  <!-- Cada exercício em uma section -->
+  <section id="ex2">
+    <h2>2. Mudar cor de fundo de &lt;p&gt;</h2>
+    <p id="paragrafo">Sou um parágrafo</p>
+    <button id="btnParagrafo">Mudar cor</button>
+  </section>
+
+  <section id="ex3">
+    <h2>3. Alert com valor de input</h2>
+    <input id="campo" type="text" placeholder="Digite algo">
+    <button id="btnCampo">Mostrar valor</button>
+  </section>
+
+  <section id="ex4-5">
+    <h2>4 e 5. Adicionar/Remover item em lista</h2>
+    <ul id="lista"><li>Item 1</li></ul>
+    <button id="btnAdd">Adicionar</button>
+    <button id="btnRemove">Excluir último</button>
+  </section>
+
+  <section id="ex6">
+  <h2>6. Alterar imagem</h2>
+  <img id="imagem" src="https://imgs.search.brave.com/5yKa_24D-9odt3-lypVzRUi7EC8v-KwyXf7S7Tp1cYc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTQx/NjM5NTU3My9wdC92/ZXRvcmlhbC9mcm9u/dC1lbmQtc29mdHdh/cmUtZGV2ZWxvcG1l/bnQtcHJvZ3JhbW1p/bmctY29kZS12ZWN0/b3ItaWxsdXN0cmF0/aW9uLmpwZz9zPTYx/Mng2MTImdz0wJms9/MjAmYz1BeVVWcEJ1/NVViR2t1VWo4T1BM/ZUQycG02U3lvMU45/TFVpX00ybDl4VEVF/PQ" alt="Imagem exemplo">
+  <br><br>
+  <!-- Botão para trocar por outra imagem da web -->
+  <button id="btnImagem">Trocar imagem (web)</button>
+  <br><br>
+  <!-- Input para escolher imagem do PC -->
+  <input type="file" id="fileInput" accept="image/*">
+  </section>
+
+
+  <section id="ex7">
+    <h2>7. Verificar/adicionar classe</h2>
+    <div id="caixa">Caixa</div>
+    <button id="btnClasse">Adicionar classe</button>
+  </section>
+
+  <section id="ex8">
+    <h2>8. Contador simples</h2>
+    <p id="contador">0</p>
+    <button id="btnMais">+</button>
+    <button id="btnMenos">-</button>
+  </section>
+
+  <section id="ex9">
+    <h2>9. Esconder elemento</h2>
+    <p id="esconder">Clique para sumir</p>
+  </section>
+
+  <section id="ex10">
+    <h2>10. Trocar texto de todos &lt;p&gt;</h2>
+    <button id="btnTrocarP">Trocar textos</button>
+  </section>
+
+  <section id="ex11">
+    <h2>11. Número aleatório</h2>
+    <button id="btnRandom">Gerar número</button>
+    <p id="num"></p>
+  </section>
+
+  <section id="ex12">
+    <h2>12. Validação de formulário</h2>
+    <input id="nome" placeholder="Digite seu nome">
+    <button id="btnValidar">Validar</button>
+  </section>
+
+  <section id="ex13">
+  <h2>13. Mouseover muda opacidade</h2>
+  <img id="foto" src="https://imgs.search.brave.com/tbfh9qVZLX5lP6JW3cqTaVOZuoEzjT3vkAOpzqbEfTs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cGl4YWJheS5jb20v/cGhvdG8vMjAyMC8w/My8xMS8xNS8xNi9j/b3VwbGUtNDkyMjQ0/Ml82NDAuanBn" alt="Foto exemplo">
+  </section>
+
+
+  <section id="ex14">
+    <h2>14. Detectar tecla pressionada</h2>
+    <p>Abra o console e pressione uma tecla</p>
+  </section>
+
+  <section id="ex15">
+    <h2>15. Modo Noturno</h2>
+    <button id="btnNoturno">Modo Noturno</button>
+  </section>
+
+  <section id="ex16">
+  <h2>16. Cronômetro</h2>
+  <p id="cronometro">00:00</p>
+  <button id="start">Iniciar</button>
+  <button id="pause">Pausar</button>
+  <button id="reset">Resetar</button>
+  </section>
+
+
+  <section id="ex17">
+    <h2>17. Evento comum em todos botões</h2>
+    <button>A</button><button>B</button>
+  </section>
+
+  <section id="ex18">
+    <h2>18. Criar &lt;p&gt; antes de div</h2>
+    <div id="alvo">Sou a div</div>
+  </section>
+
+  <section id="ex19">
+    <h2>19. Capturar valor de select</h2>
+    <select id="opcoes">
+      <option>Azul</option><option>Verde</option>
+    </select>
+    <p id="resultado"></p>
+    <button id="btnSelect">Mostrar</button>
+  </section>
+
+  <section id="ex20">
+    <h2>20. Cursor pointer em hover</h2>
+    <button id="hoverBtn">Passe o mouse</button>
+  </section>
+
+  <section id="ex21">
+    <h2>21. To-Do List</h2>
+    <ul id="todo"></ul>
+    <input id="tarefa" placeholder="Nova tarefa">
+    <button id="btnTodo">Adicionar</button>
+  </section>
+
+  <section id="ex22">
+  <h2>22. Verificar tamanho da janela</h2>
+  <p id="dispositivo">Detectando...</p>
+  </section>
+
+
+  <section id="ex23">
+    <h2>23. Accordion</h2>
+    <h3 id="accordionTitle">Título</h3>
+    <div id="conteudo">Conteúdo escondido</div>
+  </section>
+
+  <section id="ex24">
+    <h2>24. Duplo clique muda largura</h2>
+    <div id="box"></div>
+  </section>
+
+  <section id="ex25">
+    <h2>25. Limpar formulário</h2>
+    <form id="form">
+      <input><input><input>
+    </form>
+    <button id="btnLimpar">Limpar</button>
+  </section>
+
+  <section id="ex26">
+    <h2>26. Mudar cor pelo input</h2>
+    <input id="cor" placeholder="Digite uma cor">
+    <p id="texto">Texto colorido</p>
+    <button id="btnCor">Aplicar cor</button>
+  </section>
+
+  <section id="ex27">
+    <h2>27. Desabilitar botão até checkbox</h2>
+    <input type="checkbox" id="termos"> Aceito
+    <button id="enviar" disabled>Enviar</button>
+  </section>
+
+  <section id="ex28">
+  <h2>28. Relógio digital</h2>
+  <p id="relogio">00:00:00</p>
+  </section>
+
+
+  <section id="ex29">
+    <h2>29. Tabela 2x2 via DOM</h2>
+    <div id="area"></div>
+    <button id="btnTabela">Gerar tabela</button>
+  </section>
+
+  <section id="ex30">
+    <h2>30. Sistema de Curtir</h2>
+    <p id="likes">0 curtidas</p>
+    <button id="curtir">👍 Curtir</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

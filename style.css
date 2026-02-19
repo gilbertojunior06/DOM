@@ -1,0 +1,113 @@
+/* Estilo geral da página */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Cada exercício dentro de uma seção */
+section {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Títulos dos exercícios */
+section h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #444;
+}
+
+/* Botões */
+button {
+  margin-top: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background: #0078d7;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #005a9e;
+}
+
+/* Inputs e selects */
+input, select {
+  padding: 6px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Accordion */
+.show {
+  display: block;
+}
+
+/* Caixa do exercício 24 */
+#box {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width 0.3s;
+}
+
+/* Hover do exercício 20 */
+#hoverBtn:hover {
+  cursor: pointer;
+  background: #28a745;
+}
+
+/* To-Do List */
+#todo li {
+  list-style: none;
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+/* Tabela do exercício 29 */
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+}
+
+#foto {
+  transition: opacity 0.3s ease; /* animação suave */
+  cursor: pointer;
+}
+
+#cronometro {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#dispositivo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0078d7;
+}
+
+#relogio {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0078d7;
+  text-align:start;
+  margin: 10px 0;
+  font-family: monospace;
+}
